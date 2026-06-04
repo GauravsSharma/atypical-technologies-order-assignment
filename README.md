@@ -113,7 +113,7 @@ realtime-orders/
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/GauravsSharma/atypical-technologies-order-assignment.git
 cd realtime-orders
 ```
 
