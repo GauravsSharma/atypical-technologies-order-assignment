@@ -114,7 +114,7 @@ realtime-orders/
 
 ```bash
 git clone https://github.com/GauravsSharma/atypical-technologies-order-assignment.git
-cd realtime-orders
+cd atypical-technologies-order-assignment
 ```
 
 ### 2. Backend setup
